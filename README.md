@@ -1,5 +1,7 @@
 # 🌸 Petalblade Tactics
 
+[![make.fun competition](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600) [![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/wilsonchen877/petalblade-tactics/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600) [![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/wilsonchen877/petalblade-tactics/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+
 A complete, original turn-based tactics game in **one self-contained HTML file**.
 Four cute cat knights defend Blossom Valley's picnic from six mischievous
 tanuki bandits on a hand-drawn storybook tile map.
