@@ -22,6 +22,11 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
+// Petalblade Tactics: cat knights defend Blossom Valley's picnic from tanuki bandits
+// on a 10x8 storybook tile map (terrain, damage forecasts, enemy AI, two difficulties).
+const entryTitle = 'Petalblade Tactics';
+console.log(`Handing in ${entryTitle}: game/ and screenshots/ beside this file.`);
+
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
